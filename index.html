@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cheviti Vinay Kumar - AI/ML Student and Python Full-Stack Developer Portfolio. Showcasing projects in AI, Generative AI, RAG pipelines, and Computer Vision.">
+    <meta name="keywords" content="Cheviti Vinay Kumar, Vinay Kumar, AI Engineer, ML Engineer, Python Developer, RAG, LangChain, Django, YOLOv11, Portfolio">
+    <meta name="author" content="Cheviti Vinay Kumar">
+    <title>Cheviti Vinay Kumar | AI & ML Engineer | Python Full-Stack Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-dot"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Vinay<span>Kumar</span></a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="hamburger-menu" id="hamburger-menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="hero-greeting">Hi, my name is</p>
+                    <h1 class="hero-name">Cheviti Vinay Kumar</h1>
+                    <h2 class="hero-title">I build <span class="typewriter-text" id="typewriter"></span><span class="cursor">|</span></h2>
+                    <p class="hero-description">
+                        Computer Science student specializing in Artificial Intelligence and Machine Learning. 
+                        Passionate about engineering scalable Generative AI workflows, NLP models, computer vision systems, 
+                        and robust full-stack applications.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="profile.jpg" download="Cheviti_Vinay_Kumar_Resume.pdf" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download CV</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/chvinne10" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/chvinaykumarchiviti" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:chvinaykumarchiviti@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                        <a href="tel:+919177574131" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="hero-avatar">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-frame">
+                        <img src="profile.jpg" alt="Cheviti Vinay Kumar Avatar" class="avatar-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-heading text-gradient">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text-card glass-card">
+                        <p class="about-lead">
+                            I am an engineering student with a deep interest in making software systems that are smart, efficient, and interactive.
+                        </p>
+                        <p>
+                            Through my training and internships, I've developed expertise in Generative AI systems, RAG workflows, 
+                            and computer vision technologies. I enjoy bridging the gap between advanced backend algorithms (using FastAPI/Django) 
+                            and modern web user interfaces (using React).
+                        </p>
+                        <div class="info-details">
+                            <div class="info-item">
+                                <i class="fa-regular fa-envelope text-blue"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>chvinaykumarchiviti@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot text-magenta"></i>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Hyderabad, Telangana, India</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-graduation-cap text-cyan"></i>
+                                <div>
+                                    <h3>Education</h3>
+                                    <p>B.Tech in Computer Science (AI & ML)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-highlights-card glass-card">
+                        <h3 class="card-subtitle text-gradient">Core Specialties</h3>
+                        <div class="badge-container">
+                            <span class="badge badge-ai">Generative AI</span>
+                            <span class="badge badge-ai">RAG & LangChain</span>
+                            <span class="badge badge-ai">NLP Applications</span>
+                            <span class="badge badge-cv">Computer Vision</span>
+                            <span class="badge badge-cv">YOLOv11 & OpenCV</span>
+                            <span class="badge badge-web">Django & Flask</span>
+                            <span class="badge badge-web">React & WebSockets</span>
+                            <span class="badge badge-web">FastAPI & REST APIs</span>
+                            <span class="badge badge-db">MySQL & SQL</span>
+                            <span class="badge badge-db">Docker Deployment</span>
+                        </div>
+                        <div class="mini-stats">
+                            <div class="stat-box">
+                                <span class="stat-num text-cyan">8.2</span>
+                                <span class="stat-label">B.Tech CGPA</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num text-magenta">2+</span>
+                                <span class="stat-label">Internships / Training</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num text-blue">3+</span>
+                                <span class="stat-label">Major Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-heading text-gradient text-center">My Skills</h2>
+                <div class="skills-container glass-card">
+                    <div class="skills-tabs">
+                        <button class="tab-btn active" data-tab="ai-cv"><i class="fa-solid fa-brain"></i> AI & Computer Vision</button>
+                        <button class="tab-btn" data-tab="web"><i class="fa-solid fa-code"></i> Web & Database</button>
+                        <button class="tab-btn" data-tab="languages"><i class="fa-solid fa-terminal"></i> Languages & Tools</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="ai-cv">
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Natural Language Processing (NLP)</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">LangChain & Agentic Frameworks</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Retrieval-Augmented Generation (RAG)</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Prompt Engineering & LLMs</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">YOLOv11 Object Detection</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">OpenCV (Computer Vision)</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">DeepFace & Emotion Analysis</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Whisper Audio Speech Recognition</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="web">
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Django Framework</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">React.js Frontend</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">FastAPI Asynchronous Backend</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Flask Minimal Framework</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">WebSockets (Real-time Communication)</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">MySQL & Relational Databases</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JWT Authentication & Routing</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Full-Stack Architecture</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="languages">
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Python Programming</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript (ES6+)</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">SQL Language</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Data Structures & Algorithms</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Git & GitHub Version Control</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Postman API Testing</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Docker Basics</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 65%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">OOP Design Principles</span>
+                                <div class="skill-bar-container"><div class="skill-bar" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-heading text-gradient text-center">Stuff I Built</h2>
+                <p class="section-intro text-center">Interactive applications focusing on Applied AI, computer vision, and real-time backend systems.</p>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card-outer">
+                        <div class="project-card glass-card hover-glow" style="--glow-color: #00f0ff;">
+                            <div class="project-header">
+                                <div class="project-accent-bar" style="background-color: #00f0ff;"></div>
+                                <h3 class="project-title">AgriGuard+</h3>
+                                <a href="https://github.com/chvinne10/AgriGuardplus" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i> Check out</a>
+                            </div>
+                            <p class="project-subtitle">Animal Detection & Alert System</p>
+                            <p class="project-desc">
+                                Real-time monitoring system designed to protect agricultural fields by automatically detecting animal intrusion.
+                            </p>
+                            <ul class="project-details-list">
+                                <li><i class="fa-solid fa-sparkles text-cyan"></i> Built with Flask backend, integrating OpenCV image processing and YOLOv11 deep learning model.</li>
+                                <li><i class="fa-solid fa-sparkles text-cyan"></i> Achieved 83% animal detection accuracy in real-time testing environments.</li>
+                                <li><i class="fa-solid fa-sparkles text-cyan"></i> Sends automatic alerts and records security events in a centralized MySQL database.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="tag"><i class="fa-solid fa-eye"></i> OpenCV</span>
+                                <span class="tag"><i class="fa-solid fa-brain"></i> YOLOv11</span>
+                                <span class="tag"><i class="fa-solid fa-server"></i> Flask</span>
+                                <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
+                            </div>
+                            <div class="card-hover-overlay">
+                                <span>VIEW REPO DETAILS • VIEW REPO DETAILS •</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card-outer">
+                        <div class="project-card glass-card hover-glow" style="--glow-color: #a855f7;">
+                            <div class="project-header">
+                                <div class="project-accent-bar" style="background-color: #a855f7;"></div>
+                                <h3 class="project-title">AI Interview & GD Mentor</h3>
+                                <a href="https://github.com/chvinne10" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i> Check out</a>
+                            </div>
+                            <p class="project-subtitle">Task-Oriented Mock Simulator</p>
+                            <p class="project-desc">
+                                Interactive simulator utilizing conversational models and behavioral computer vision to evaluate candidates.
+                            </p>
+                            <ul class="project-details-list">
+                                <li><i class="fa-solid fa-sparkles text-purple"></i> Integrated Gemini API for custom task-oriented dialogues and AI feedback.</li>
+                                <li><i class="fa-solid fa-sparkles text-purple"></i> Uses DeepFace model for real-time automated behavioral evaluation and emotion tracking.</li>
+                                <li><i class="fa-solid fa-sparkles text-purple"></i> Whisper model integration transforms speech answers into readable input for the prompt engine.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag"><i class="fa-brands fa-react"></i> React</span>
+                                <span class="tag"><i class="fa-solid fa-cube"></i> Django</span>
+                                <span class="tag"><i class="fa-solid fa-microphone"></i> Whisper</span>
+                                <span class="tag"><i class="fa-solid fa-brain"></i> Gemini API</span>
+                                <span class="tag"><i class="fa-solid fa-smile"></i> DeepFace</span>
+                            </div>
+                            <div class="card-hover-overlay">
+                                <span>VIEW REPO DETAILS • VIEW REPO DETAILS •</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card-outer">
+                        <div class="project-card glass-card hover-glow" style="--glow-color: #3b82f6;">
+                            <div class="project-header">
+                                <div class="project-accent-bar" style="background-color: #3b82f6;"></div>
+                                <h3 class="project-title">Smart Field Work Manager</h3>
+                                <a href="https://github.com/chvinne10" target="_blank" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i> Check out</a>
+                            </div>
+                            <p class="project-subtitle">Real-time Task & Team Tracker</p>
+                            <p class="project-desc">
+                                Full-stack management system tailored for overseeing and tracking dynamic field team operations.
+                            </p>
+                            <ul class="project-details-list">
+                                <li><i class="fa-solid fa-sparkles text-blue"></i> Configured instant real-time synchronization utilizing WebSockets channel layers.</li>
+                                <li><i class="fa-solid fa-sparkles text-blue"></i> Secured routing using JSON Web Token (JWT) credentials & auth policies.</li>
+                                <li><i class="fa-solid fa-sparkles text-blue"></i> Designed relational database modeling in MySQL for dynamic performance reporting.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag"><i class="fa-brands fa-react"></i> React</span>
+                                <span class="tag"><i class="fa-solid fa-cube"></i> Django</span>
+                                <span class="tag"><i class="fa-solid fa-network-wired"></i> WebSockets</span>
+                                <span class="tag"><i class="fa-solid fa-key"></i> JWT</span>
+                                <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
+                            </div>
+                            <div class="card-hover-overlay">
+                                <span>VIEW REPO DETAILS • VIEW REPO DETAILS •</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-heading text-gradient text-center">Internships & Training</h2>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item timeline-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card card-hover">
+                            <div class="timeline-card-header">
+                                <div class="timeline-icon"><i class="fa-solid fa-briefcase text-cyan"></i></div>
+                                <div>
+                                    <h3 class="timeline-role">AI Intern</h3>
+                                    <span class="timeline-company">Innomatics Research Labs</span>
+                                </div>
+                            </div>
+                            <p class="timeline-duration">Feb 2026 - Present | Hyderabad, India</p>
+                            <ul class="timeline-bullets">
+                                <li>Developed and optimized Generative AI workflows, focusing on Natural Language Processing (NLP) applications.</li>
+                                <li>Engineered contextual AI systems utilizing the LangChain framework and Retrieval-Augmented Generation (RAG) pipelines.</li>
+                                <li>Built high-performance, asynchronous backend deployment architectures leveraging FastAPI.</li>
+                                <li>Applied advanced Prompt Engineering techniques to refine LLM accuracy, safety, and output reliability.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item timeline-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card card-hover">
+                            <div class="timeline-card-header">
+                                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap text-magenta"></i></div>
+                                <div>
+                                    <h3 class="timeline-role">Python Full-Stack with AI Trainee</h3>
+                                    <span class="timeline-company">10kcoders</span>
+                                </div>
+                            </div>
+                            <p class="timeline-duration">2025 - 2026 | Hyderabad, India</p>
+                            <ul class="timeline-bullets">
+                                <li>Completed intensive immersive training focused entirely on Python Full-Stack web development architectures.</li>
+                                <li>Gained hands-on experience integrating intelligent AI modules with modern interactive frontend components.</li>
+                                <li>Scaled application design paradigms through relational database querying, authentication schemes, and RESTful routing.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Leadership Section -->
+        <section id="education" class="edu-achieve-section scroll-reveal">
+            <div class="container">
+                <div class="edu-achieve-grid">
+                    <!-- Left: Education -->
+                    <div>
+                        <h2 class="section-heading text-gradient">Education</h2>
+                        <div class="education-timeline">
+                            <div class="edu-card glass-card card-hover">
+                                <h3 class="edu-degree">B.Tech in Computer Science</h3>
+                                <p class="edu-specialization">Specialization in AI & ML</p>
+                                <p class="edu-school">JNTU College of Engineering</p>
+                                <div class="edu-meta">
+                                    <span>2022 - 2026</span>
+                                    <span class="edu-score">CGPA: 8.2</span>
+                                </div>
+                            </div>
+                            
+                            <div class="edu-card glass-card card-hover">
+                                <h3 class="edu-degree">Intermediate Education</h3>
+                                <p class="edu-specialization">TSBIE Board</p>
+                                <p class="edu-school">MJPTBCWRIES Junior College</p>
+                                <div class="edu-meta">
+                                    <span>2020 - 2022</span>
+                                    <span class="edu-score">Marks: 95%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Achievements & Leadership -->
+                    <div>
+                        <h2 class="section-heading text-gradient">Leadership & Achievements</h2>
+                        <div class="achieve-list">
+                            <div class="achieve-card glass-card card-hover">
+                                <div class="achieve-icon"><i class="fa-solid fa-trophy text-yellow"></i></div>
+                                <div class="achieve-content">
+                                    <h3>Event Organization</h3>
+                                    <p>Successfully coordinated and conducted a college-level Hackathon, managing event logistics, sponsor communication, and student participation.</p>
+                                </div>
+                            </div>
+
+                            <div class="achieve-card glass-card card-hover">
+                                <div class="achieve-icon"><i class="fa-solid fa-user-tie text-blue"></i></div>
+                                <div class="achieve-content">
+                                    <h3>Student Leadership</h3>
+                                    <p>Actively served as Class Representative for two consecutive years, facilitating communication between students and faculty, and resolving academic concerns.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-heading text-gradient text-center">Get In Touch</h2>
+                <p class="section-intro text-center">Feel free to reach out for internship opportunities, project collaborations, or tech talks!</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-info glass-card">
+                        <h3>Connect With Me</h3>
+                        <p class="contact-subtext">Always open to discussions about Generative AI, full-stack architectures, or new technology stacks.</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:chvinaykumarchiviti@gmail.com" class="contact-method-item">
+                                <div class="method-icon"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="method-details">
+                                    <span>Email</span>
+                                    <p>chvinaykumarchiviti@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="tel:+919177574131" class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="method-details">
+                                    <span>Phone</span>
+                                    <p>+91 9177574131</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="method-details">
+                                    <span>Location</span>
+                                    <p>Hyderabad, Telangana, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-circles">
+                            <a href="https://github.com/chvinne10" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com/in/chvinaykumarchiviti" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Project discussion, internship request...">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                        <div id="form-response" class="form-response-msg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bottom">
+        <div class="container">
+            <p>&copy; 2026 Cheviti Vinay Kumar. Built with absolute visual precision.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
